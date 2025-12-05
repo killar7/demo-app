@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+.nav-link {
+  color: #e5e5e5 !important;    
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+  color: #0988d7 !important;   
+  transition: 0.3s;
+}
+
+.nav-link.active {
+  color: #ff9800 !important;   
+  border-bottom: 2px solid #ff9800;
+}
+
